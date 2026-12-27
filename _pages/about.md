@@ -10,9 +10,9 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 
-I am an undergraduate student at **Nankai University**. My research focuses on building reliable and autonomous AI systems for software engineering.
+I am an undergraduate student majoring in Software Engineering at **Nankai University**.
 
-I am particularly interested in **AI for Software Engineering**, including **LLM-based agents**, **automated software repair**, and **software build and evaluation**.
+My research interests lie in **AI for Software Engineering (AI4SE)**, with a particular focus on the **reliability and evaluation of LLM-based agents**. My recent work explores how to diagnose and recover from agent failures, as well as how to evaluate automated software repair through executable verification.
 
 <span class='anchor' id='news'></span>
 
