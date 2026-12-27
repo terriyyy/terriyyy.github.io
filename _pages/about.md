@@ -18,14 +18,38 @@ I am particularly interested in **AI for Software Engineering**, including **LLM
 
 # 🔥 News
 
+- **[Dec. 2026]** Our report on the **Build-Bench Challenge** was accepted at ICSE 2027.
 - **[Sep. 2026]** Received the Huameng Scholarship.
-- **[Jul. 2026]** Joined the preparation and platform development of the ICSE 2027 Build-Bench Challenge.
-- **[Jul. 2026]** Our paper **“Debugging the Debuggers”** was accepted to the Industry Showcase Track at ASE 2026.
+- **[Jul. 2026]** Our paper **“Debugging the Debuggers”** was accepted at ASE 2026.
 - **[Apr. 2026]** Began leading a student innovation project on multimodal AgentOps monitoring and automated root-cause analysis.
 
 <span class='anchor' id='publications'></span>
 
 # 📝 Publications
+
+<div class='paper-box'>
+<div class='paper-box-image'>
+<div>
+<div class="badge">ICSE 2027 · CCF A</div>
+<a href="images/publications/buildbench-icse27.png"><img src='images/publications/buildbench-icse27.png' alt="Build-Bench: independent verification of an agent's patch on a clean source tree" width="100%"></a>
+</div>
+</div>
+<div class='paper-box-text' markdown="1">
+
+**Build-Bench Challenge: Organizing and Evaluating Cross-Architecture Package Repair Agents**
+
+<span class="paper-time-badge">ICSE 2027 · CCF A</span>
+
+Chenyu Zhao, Shenglin Zhang, Zihao Huang, **Yihang Lin**, An Xu, Chengtai Li, Chetan Bansal, Saravan Rajmohan, Minghua Ma
+
+[[**Project**]](https://aiops-lab-nku.github.io/BuildBench/)
+
+- We tested 19 LLM-based agents on 200 cross-architecture build failures. The hidden test set covered all six migration directions among x86_64, AArch64, and RISC-V.
+- Agents worked from source code and initial failure logs without further build feedback. We independently verified repairs by replaying patches on clean source trees and checking the resulting packages.
+- The top-ranked agent repaired 156 cases (78.0%). Other agents repaired 31 cases it missed, bringing total coverage to 187 of 200 cases (93.5%).
+
+</div>
+</div>
 
 <div class='paper-box'>
 <div class='paper-box-image'>
@@ -44,8 +68,9 @@ Chenyu Zhao, Shenglin Zhang<sup>*</sup>, **Yihang Lin**, Wenwei Gu, Zhimin Chen,
 
 [[**Paper**]](https://arxiv.org/abs/2605.08717)
 
-- Introduces PROBE, a failure-anchored recovery pipeline that turns execution telemetry into localized diagnoses and grounded guidance for failed software-engineering agents.
-- Evaluates structured recovery across repository repair, enterprise workflow recovery, and AIOps mitigation.
+- PROBE uses execution traces to diagnose why software engineering agents fail and guide their next attempt.
+- Its guidance gate filters out recommendations that lack supporting evidence or require actions beyond the agent’s control.
+- Across 257 initially unresolved cases in software repair, enterprise workflows, and AIOps, PROBE achieved 65.37% top-1 diagnosis accuracy and a 21.79% recovery rate.
 
 </div>
 </div>
@@ -53,6 +78,29 @@ Chenyu Zhao, Shenglin Zhang<sup>*</sup>, **Yihang Lin**, Wenwei Gu, Zhimin Chen,
 <span class='anchor' id='projects'></span>
 
 # ⚙️ Projects
+
+<div class='paper-box'>
+<div class='paper-box-image'>
+<div>
+<div class="badge">Build-Bench</div>
+<img src='images/projects/buildbench.png' alt="Build-Bench package repair and verification workflow" width="100%">
+</div>
+</div>
+<div class='paper-box-text' markdown="1">
+
+**ICSE 2027 Build-Bench Challenge: Evaluation Platform and Infrastructure**
+
+<span class="paper-role-badge">Organizing Team Member</span> <span class="paper-time-badge">Jul. 2026 – Present</span>
+
+[[**Project**]](https://aiops-lab-nku.github.io/BuildBench/) [[**Baseline Code**]](https://github.com/AIOps-Lab-NKU/BuildBench-Agent-Baseline)
+
+- Built a Docker-based validator that replays patches on clean source trees, runs offline builds, and checks package names, versions, and target architectures.
+- Implemented concurrent agent execution in isolated environments, designed a common submission protocol, and developed the Starter Kit for local testing.
+- Integrated model API access and added submission versioning, eligibility checks, progress tracking, and results visualization to the competition platform.
+- The platform supported 65 registered teams and ran 3,800 evaluations for the 19 finalists.
+
+</div>
+</div>
 
 <div class='paper-box'>
 <div class='paper-box-image'>
@@ -70,28 +118,6 @@ Chenyu Zhao, Shenglin Zhang<sup>*</sup>, **Yihang Lin**, Wenwei Gu, Zhimin Chen,
 - Lead the design of a low-intrusion observability pipeline that organizes agent execution traces into aligned Trace–Span timelines.
 - Develop reflection-guided root-cause analysis for instruction drift, hallucinations, and tool-use failures, with verified diagnoses feeding prompt- and tool-level repair.
 - National Undergraduate Innovation Training Program project, selected as a municipal-level project.
-
-</div>
-</div>
-
-<div class='paper-box'>
-<div class='paper-box-image'>
-<div>
-<div class="badge">Build-Bench</div>
-<img src='images/projects/buildbench.png' alt="Build-Bench package repair and verification workflow" width="100%">
-</div>
-</div>
-<div class='paper-box-text' markdown="1">
-
-**ICSE 2027 Build-Bench Challenge Platform and Preparation**
-
-<span class="paper-role-badge">Team Member</span> <span class="paper-time-badge">Jul. 2026 – Present</span>
-
-[[**Code**]](https://github.com/AIOps-Lab-NKU/BuildBench-Agent-Baseline) [[**Paper**]](https://arxiv.org/abs/2511.00780)
-
-- Contribute to challenge preparation and platform development for LLM agents that diagnose and repair real package-build failures arising during cross-architecture migration.
-- Help implement a tool-augmented repair workflow that spans package inspection, failure localization, source and configuration editing, build submission, and iterative diagnosis from updated build logs.
-- Support a reproducible evaluation protocol across x86_64, Arm64, and RISC-V environments, where a repair is accepted only after a clean executable build on the target architecture.
 
 </div>
 </div>
