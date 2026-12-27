@@ -19,7 +19,7 @@ My research interests lie in **AI for Software Engineering (AI4SE)**, with a par
 # 🔥 News
 
 - **[Dec. 2026]** Our report on the **Build-Bench Challenge** was accepted at ICSE 2027.
-- **[Sep. 2026]** Received the Huameng Scholarship.
+- **[Sep. 2026]** Received the Huameng Scholarship (1% selection rate).
 - **[Jul. 2026]** Our paper **“Debugging the Debuggers”** was accepted at ASE 2026.
 - **[Apr. 2026]** Began leading a student innovation project on multimodal AgentOps monitoring and automated root-cause analysis.
 
